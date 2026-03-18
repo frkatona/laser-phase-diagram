@@ -1,0 +1,21 @@
+study,x_dwell_s,y_irr_w_cm2,thickness_um
+"Konstantinou 2020
+TPP SiOC",1e-13,3950000000000.0,200.0
+"Nakajima 2018
+fs PDMS→SiC",0.0008,620000000000.0,100.0
+"Ligon 2019
+UV pulsed crosslink",1e-07,460000.0,1000.0
+"Anas 2022
+CO2 PCS→LISiC",0.00075,500000.0,200.0
+"Colombo 2001
+PCS thin film",0.005,20000.0,0.7
+"Tangermann 2016
+cw coating pyrolysis",0.0029,600000.0,20.0
+"Horcher 2024
+melt-pool composite",0.004,800000.0,20.0
+"Peters 2023
+SLRS powder bed",0.45,9000.0,200.0
+"Kimura 2023
+bulk alumina",60.0,318.0,1000.0
+"Okoroanyanwu 2021
+flash photothermal",0.001,9300.0,8.0

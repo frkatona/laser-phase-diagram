@@ -1,0 +1,10 @@
+paper,process,precursor,target,atmosphere,wavelength_nm,pulse_duration_fs,rep_rate_MHz,avg_power_mW,spot_diameter_um,scan_speed_mm_s,peak_irradiance_W_cm2,fluence_per_pass_J_cm2,line_energy_J_mm,green_thickness_um,ceramic_thickness_um
+Konstantinou 2020,Two‑photon polymerization,acrylate siloxane PDC resin,SiOC glass ceramic,air,780.0,100.0,80.0,20.0,1.0,0.1,3900000000000.0,100.0,0.2,200,150
+Nakajima 2018,fs heat‑accumulation pyrolysis,PDMS,β‑SiC,air,522.0,192.0,63.0,150.0,1.6,2.0,620000000000.0,6000.0,0.075,1000,300
+Ligon 2019,UV pulsed crosslinking,carbosilane / silazane,crosslinked green body,air,355.0,1000000.0,0.01,90.0,5.0,10.0,460000.0,1.0,0.009,1000,0
+Anas 2022,CO2 raster pyrolysis,polycarbosilane,LISiC,Ar,10600.0,1000000000.0,0.0,20000.0,150.0,200.0,500000.0,10.0,0.1,50,200
+Tangermann 2016,cw coating ceramization,organosilazane + ZrO2,SiCN / ZrO2 composite,air,1064.0,1000000000.0,0.0,10000.0,200.0,70.0,600000.0,15.0,0.14,30,20
+Horcher 2024,laser melt composite,organosilazane + Al2O3 ZrO2,protective ceramic layer,air,1070.0,1000000000.0,0.0,15000.0,250.0,60.0,800000.0,20.0,0.25,40,25
+Peters 2023,SLRS powder,Si + C + Hf powders,SiC / Si3N4 / HfC composite,N2,1070.0,1000000000.0,0.0,4000.0,750.0,1.7,9000.0,150.0,2.3,200,200
+Kimura 2023,bulk photonic sintering,Al2O3 compact,dense alumina,air,1070.0,60000000000.0,0.0,100000.0,10000.0,0.0,318.0,1000.0,,1000,1000
+Okoroanyanwu 2021,flash photothermal,polycarbosilane,β‑SiC / SiOC,air,,1000000000.0,0.001,,,,9300.0,8.17,,8,8
